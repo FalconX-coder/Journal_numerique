@@ -1,0 +1,26 @@
+
+/* DESIGN GLOBAL */
+
+body {
+    margin: 0;
+    background-color: #101820;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* TITRE */
+
+h1 {
+    color: #D4AF37;
+    text-align: center;
+    margin-top: 100px;
+    font-size: 45px;
+}
+
+/* DESCRIPTION */
+
+p {
+    text-align: center;
+    color: #cccccc;
+    font-size: 18px;
+}
